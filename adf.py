@@ -9,7 +9,7 @@ class ADFEngine:
         self.totalTimeStamps = len(self.residuals)
         self.maxLags = maxLags
 
-        self.gamma = None #first cell in the gradient matrix
+        self.gamma = None #first cell in the gradient matrix to be calculated
 
     def fit(self):
         #Designing the N matrix. Method, create 2 matrices and subtract one from the other. 
