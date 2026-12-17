@@ -1,6 +1,8 @@
 #This file calculates the OLS regression line between the 2 stocks including it's spread and hedge ratio. We will then use the calculated
 # spread and feed it through to another program in order to calculate gamma. 
 
+#Currently, taking a break for university/other side projects
+
 import numpy as np
 
 
